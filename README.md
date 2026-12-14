@@ -47,5 +47,5 @@ npm.cmd run dev
 
 ## 来源
 
-项目在 [Datawhale HelloAgents 第 13 章实践项目](https://github.com/datawhalechina/hello-agents/tree/main/code/chapter13/helloagents-trip-planner)基础上改编，保留上游随附的[许可文本](LICENSE.txt)。首页照片与校标来自项目现有素材，照片原帖可由首页轮播点击查看，相关素材的权利归原权利人。
+项目在  HelloAgents (https://github.com/datawhalechina/hello-agents/tree/main/code/chapter13/helloagents-trip-planner)基础上改编，保留上游随附的[许可文本](LICENSE.txt)。首页照片与校标来自项目现有素材，照片原帖可由首页轮播点击查看，相关素材的权利归原权利人。
 
